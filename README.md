@@ -2,8 +2,6 @@
 
 Haces una pregunta en inglés y el sistema responde con citas a los artículos que la sustentan. Si el corpus no tiene información suficiente, lo dice en vez de inventar.
 
-[Demo en Hugging Face](https://huggingface.co/spaces/mateobtw18/arxiv-rag-search)
-
 ## Cómo funciona
 
 ```mermaid
@@ -36,7 +34,7 @@ Evaluación manual mía, de 1 a 5, sobre 11 preguntas: 8 del dominio y 3 ajenas 
 
 ## Qué hay en el repositorio
 
-`examenIIB_MateoCumbal.ipynb` tiene el desarrollo completo, con la justificación de cada decisión. El índice y la app desplegada están en Hugging Face.
+`examenIIB_MateoCumbal.ipynb` tiene el desarrollo completo, con la justificación de cada decisión. El índice está en Hugging Face.
 
 ---
 
